@@ -614,29 +614,6 @@ ul {
   padding-inline: 18px;
 }
 
-.publication-media-placeholder {
-  flex-direction: column;
-  gap: 4px;
-  border: 1px solid var(--line);
-  background: var(--surface-muted);
-  text-align: center;
-}
-
-.publication-media-tag {
-  color: var(--accent-strong);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.publication-media-caption {
-  color: var(--text-soft);
-  font-size: 0.82rem;
-  font-weight: 500;
-  line-height: 1.3;
-}
-
 .publication-media img,
 .publication-media video {
   width: 100%;
